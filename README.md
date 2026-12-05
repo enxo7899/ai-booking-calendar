@@ -1,5 +1,7 @@
 # AI booking calendar: book, move and rescue a sick day in plain words
 
+[![Tests](https://github.com/enxo7899/ai-booking-calendar/actions/workflows/pages.yml/badge.svg)](https://github.com/enxo7899/ai-booking-calendar/actions/workflows/pages.yml) [![Live demo](https://img.shields.io/badge/live%20demo-open-1f5c4a)](https://enxo7899.github.io/ai-booking-calendar/) [![MIT](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
+
 Appointment businesses lose hours to the phone-and-diary shuffle: finding a slot that suits the client, the therapist and the room, and redoing a whole day when someone calls in sick. Orari lets the front desk type what needs to happen ("Arben called in sick today"), proposes the least disruptive change, drafts the messages to clients, and refuses anything unsafe, like a double booking, in code.
 
 **▶ Live demo: https://enxo7899.github.io/ai-booking-calendar/** (click **Try a scenario → A therapist calls in sick**, then **Approve plan**)
